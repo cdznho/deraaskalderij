@@ -20,12 +20,13 @@ const meta = {
   '020-club-brugge-stadiondossier': { category: 'voetbal', date: '2026-07-09', location: 'Brugge', tags: ['club brugge', 'stadion', 'jan breydel'] },
   '021-gent-matcha-latte': { category: 'gent', date: '2026-07-09', location: 'Gent', tags: ['gent', 'matcha', 'hipster'] },
   '022-mohammed-marokko-vuvuzelas': { category: 'voetbal', date: '2026-07-09', location: 'Brussel', tags: ['marokko', 'frankrijk', 'vuvuzela'] },
-  '024-wout-faes-messi-wassen': { category: 'voetbal', date: '2026-07-10', location: 'Brussel', tags: ['wout faes', 'maradona', 'belgie', 'spanje'] }
+  '024-wout-faes-messi-wassen': { category: 'voetbal', date: '2026-07-10', location: 'Brussel', tags: ['wout faes', 'maradona', 'belgie', 'spanje'] },
+  '025-rousseau-een-ster': { category: 'politiek', date: '2026-11-29', location: 'Brussel', tags: ['conner rousseau', 'bart de wever', 'begroting', 'vooruit'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'wout-faes-messi-wassen';
+const featuredSlug = 'rousseau-een-ster';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
