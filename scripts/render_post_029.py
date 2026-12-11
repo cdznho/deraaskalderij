@@ -3,8 +3,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "assets" / "sources" / "029-stroomimport-streekproduct.jpg"
-OUT = ROOT / "assets" / "posts" / "029-stroomimport-streekproduct.png"
+SRC = ROOT / "assets" / "sources" / "029-schipdonkkanaal-herstelfactuur.jpg"
+OUT = ROOT / "assets" / "posts" / "029-schipdonkkanaal-herstelfactuur.png"
 
 W, H = 1080, 1350
 INK = "#111111"
@@ -93,10 +93,10 @@ def draw_logo(draw, x, y, scale=1.0):
 
 
 def draw_stamp(draw):
-    draw.rectangle((70, 725, 280, 765), fill=ORANGE)
-    draw.text((92, 733), "STROOMIMPORT", font=font(ARIAL_BOLD, 20), fill=INK)
-    draw.rectangle((730, 725, 1010, 779), fill=(17, 17, 17, 225))
-    draw.text((754, 739), "RECORD: 31,5 TWH", font=font(ARIAL_BOLD, 24), fill=PAPER)
+    draw.rectangle((70, 725, 340, 765), fill=ORANGE)
+    draw.text((92, 733), "SCHIPDONKKANAAL", font=font(ARIAL_BOLD, 20), fill=INK)
+    draw.rectangle((770, 725, 1010, 779), fill=(17, 17, 17, 225))
+    draw.text((794, 739), "50 JAAR FOUT", font=font(ARIAL_BOLD, 24), fill=PAPER)
 
 
 def main():
@@ -125,7 +125,7 @@ def main():
     draw.ellipse((980, 58, 1018, 96), fill=ORANGE)
     draw_stamp(draw)
 
-    headline = "Een derde van onze stroom komt uit het buitenland en heet nu streekproduct"
+    headline = "Vlaanderen zet eigen fout na 50 jaar recht en stuurt de gedupeerden de factuur"
     face, lines, spacing = headline_font(draw, headline)
     y = 864
     for line in lines:
@@ -134,7 +134,7 @@ def main():
 
     draw.line((70, y + 20, 1010, y + 20), fill=ORANGE, width=5)
     deck_font = font(ARIAL, 28)
-    deck = "De netbeheerder plakt een etiket op Franse stroom: ingestoken in België, dus lokaal."
+    deck = "Eigenaars krijgen een nota voor de rechtzetting van de fout die hun velden vijftig jaar in onzekerheid hield."
     deck_y = y + 54
     for line in wrap(draw, deck, deck_font, 790):
         draw.text((70, deck_y), line, font=deck_font, fill=MUTED)

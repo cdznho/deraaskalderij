@@ -25,12 +25,12 @@ const meta = {
   '026-knokke-strandbar-hoogste-bod': { category: 'vlaanderen', date: '2026-12-04', location: 'Knokke-Heist', tags: ['knokke-heist', 'strandbar', 'raad van state', 'zomer 2027'] },
   '027-eindejaarspremie-kerstkaartje': { category: 'vlaanderen', date: '2026-12-08', location: 'Brussel', tags: ['eindejaarspremie', 'fod financien', 'belastingen', 'begroting'] },
   '028-indexdeal-ontvangstbewijs': { category: 'politiek', date: '2026-12-09', location: 'Brussel', tags: ['indexdeal', 'sociale partners', 'begroting', 'vooruit'] },
-  '029-stroomimport-streekproduct': { category: 'vlaanderen', date: '2026-12-10', location: 'Brussel', tags: ['stroomimport', 'kerncentrales', 'energie', 'netbeheerder'] }
+  '029-schipdonkkanaal-herstelfactuur': { category: 'vlaanderen', date: '2026-12-11', location: 'Maldegem', tags: ['schipdonkkanaal', 'planbatenheffing', 'landbouw', 'jo brouns'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'stroomimport-streekproduct';
+const featuredSlug = 'schipdonkkanaal-herstelfactuur';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
