@@ -27,12 +27,13 @@ const meta = {
   '028-indexdeal-ontvangstbewijs': { category: 'politiek', date: '2026-12-09', location: 'Brussel', tags: ['indexdeal', 'sociale partners', 'begroting', 'vooruit'] },
   '029-schipdonkkanaal-herstelfactuur': { category: 'vlaanderen', date: '2026-12-11', location: 'Maldegem', tags: ['schipdonkkanaal', 'planbatenheffing', 'landbouw', 'jo brouns'] },
   '030-regering-doorstart-curator': { category: 'politiek', date: '2026-12-15', location: 'Brussel', tags: ['doorstart', 'bart de wever', 'begroting', 'lopende zaken'] },
-  '031-nmbs-tarieven-extra-reistijd': { category: 'vlaanderen', date: '2026-12-16', location: 'Brussel', tags: ['nmbs', 'treintarieven', 'vertraging', 'pendelen'] }
+  '031-nmbs-tarieven-extra-reistijd': { category: 'vlaanderen', date: '2026-12-16', location: 'Brussel', tags: ['nmbs', 'treintarieven', 'vertraging', 'pendelen'] },
+  '032-de-lijn-staking-voor-de-baas': { category: 'vlaanderen', date: '2026-12-17', location: 'Mechelen', tags: ['de lijn', 'staking', 'vakbonden', 'mobiliteit'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'nmbs-tarieven-extra-reistijd';
+const featuredSlug = 'de-lijn-staking-voor-de-baas';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
