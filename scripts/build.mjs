@@ -29,12 +29,13 @@ const meta = {
   '030-regering-doorstart-curator': { category: 'politiek', date: '2026-12-15', location: 'Brussel', tags: ['doorstart', 'bart de wever', 'begroting', 'lopende zaken'] },
   '031-nmbs-tarieven-extra-reistijd': { category: 'vlaanderen', date: '2026-12-16', location: 'Brussel', tags: ['nmbs', 'treintarieven', 'vertraging', 'pendelen'] },
   '032-de-lijn-staking-voor-de-baas': { category: 'vlaanderen', date: '2026-12-17', location: 'Mechelen', tags: ['de lijn', 'staking', 'vakbonden', 'mobiliteit'] },
-  '033-bpost-echt-prior-zegel': { category: 'vlaanderen', date: '2026-12-22', location: 'Brussel', tags: ['bpost', 'prior', 'postzegel', 'bipt'] }
+  '033-bpost-echt-prior-zegel': { category: 'vlaanderen', date: '2026-12-22', location: 'Brussel', tags: ['bpost', 'prior', 'postzegel', 'bipt'] },
+  '034-antwerpen-chinese-drones': { category: 'vlaanderen', date: '2026-12-23', location: 'Antwerpen', tags: ['antwerpen', 'politie', 'drones', 'defensie'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'bpost-echt-prior-zegel';
+const featuredSlug = 'antwerpen-chinese-drones';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
