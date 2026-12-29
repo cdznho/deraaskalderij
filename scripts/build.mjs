@@ -31,12 +31,13 @@ const meta = {
   '032-de-lijn-staking-voor-de-baas': { category: 'vlaanderen', date: '2026-12-17', location: 'Mechelen', tags: ['de lijn', 'staking', 'vakbonden', 'mobiliteit'] },
   '033-bpost-echt-prior-zegel': { category: 'vlaanderen', date: '2026-12-22', location: 'Brussel', tags: ['bpost', 'prior', 'postzegel', 'bipt'] },
   '034-antwerpen-chinese-drones': { category: 'vlaanderen', date: '2026-12-23', location: 'Antwerpen', tags: ['antwerpen', 'politie', 'drones', 'defensie'] },
-  '035-brasschaat-hondenweide-bodemattest': { category: 'vlaanderen', date: '2026-12-24', location: 'Brasschaat', tags: ['brasschaat', 'pfas', 'bodemattest', 'hondenweide'] }
+  '035-brasschaat-hondenweide-bodemattest': { category: 'vlaanderen', date: '2026-12-24', location: 'Brasschaat', tags: ['brasschaat', 'pfas', 'bodemattest', 'hondenweide'] },
+  '036-wilsele-viaduct-open-gym': { category: 'vlaanderen', date: '2026-12-29', location: 'Wilsele', tags: ['wilsele', 'leuven', 'e314', 'awv', 'viaduct'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'brasschaat-hondenweide-bodemattest';
+const featuredSlug = 'wilsele-viaduct-open-gym';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
