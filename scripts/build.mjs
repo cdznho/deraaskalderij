@@ -32,12 +32,13 @@ const meta = {
   '033-bpost-echt-prior-zegel': { category: 'vlaanderen', date: '2026-12-22', location: 'Brussel', tags: ['bpost', 'prior', 'postzegel', 'bipt'] },
   '034-antwerpen-chinese-drones': { category: 'vlaanderen', date: '2026-12-23', location: 'Antwerpen', tags: ['antwerpen', 'politie', 'drones', 'defensie'] },
   '035-brasschaat-hondenweide-bodemattest': { category: 'vlaanderen', date: '2026-12-24', location: 'Brasschaat', tags: ['brasschaat', 'pfas', 'bodemattest', 'hondenweide'] },
-  '036-wilsele-viaduct-open-gym': { category: 'vlaanderen', date: '2026-12-29', location: 'Wilsele', tags: ['wilsele', 'leuven', 'e314', 'awv', 'viaduct'] }
+  '036-wilsele-viaduct-open-gym': { category: 'vlaanderen', date: '2026-12-29', location: 'Wilsele', tags: ['wilsele', 'leuven', 'e314', 'awv', 'viaduct'] },
+  '037-vooruit-afwezigheidsbericht-bali': { category: 'politiek', date: '2026-12-30', location: 'Brussel', tags: ['vooruit', 'bart de wever', 'begroting', 'conner rousseau', 'bali'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'wilsele-viaduct-open-gym';
+const featuredSlug = 'vooruit-afwezigheidsbericht-bali';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
