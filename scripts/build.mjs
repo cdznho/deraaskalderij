@@ -33,12 +33,13 @@ const meta = {
   '034-antwerpen-chinese-drones': { category: 'vlaanderen', date: '2026-12-23', location: 'Antwerpen', tags: ['antwerpen', 'politie', 'drones', 'defensie'] },
   '035-brasschaat-hondenweide-bodemattest': { category: 'vlaanderen', date: '2026-12-24', location: 'Brasschaat', tags: ['brasschaat', 'pfas', 'bodemattest', 'hondenweide'] },
   '036-wilsele-viaduct-open-gym': { category: 'vlaanderen', date: '2026-12-29', location: 'Wilsele', tags: ['wilsele', 'leuven', 'e314', 'awv', 'viaduct'] },
-  '037-vooruit-afwezigheidsbericht-bali': { category: 'politiek', date: '2026-12-30', location: 'Brussel', tags: ['vooruit', 'bart de wever', 'begroting', 'conner rousseau', 'bali'] }
+  '037-vooruit-afwezigheidsbericht-bali': { category: 'politiek', date: '2026-12-30', location: 'Brussel', tags: ['vooruit', 'bart de wever', 'begroting', 'conner rousseau', 'bali'] },
+  '038-gevangenen-kazerne-navo-norm': { category: 'politiek', date: '2026-12-31', location: 'Brussel', tags: ['justitie', 'defensie', 'gevangenissen', 'annelies verlinden', 'navo'] }
 };
 
 const categoryNames = { politiek: 'Politiek', voetbal: 'Voetbal', vlaanderen: 'Vlaanderen', brussel: 'Brussel', gent: 'Gent', cultuur: 'Cultuur' };
 const categoryOrder = ['politiek', 'voetbal', 'vlaanderen', 'brussel', 'gent', 'cultuur'];
-const featuredSlug = 'vooruit-afwezigheidsbericht-bali';
+const featuredSlug = 'gevangenen-kazerne-navo-norm';
 const analyticsId = 'G-SSSGV5T6QL';
 const siteUrl = 'https://cdznho.github.io/deraaskalderij';
 const waitlistFormAction = 'https://docs.google.com/forms/d/e/1FAIpQLSf3MvykFejEM2uANZf6Sy-hs2lpVfaIHGz2PW66A8yxutXXZA/formResponse';
